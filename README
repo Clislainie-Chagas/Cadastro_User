@@ -1,0 +1,29 @@
+Api / MongoDb / Mongoose.
+
+    // No terminal: 
+    //     npm init -y
+    //     npm i express
+    //     npm i nodemoon -D 
+    //     npm i mongoose
+
+    // No arquivo index.js, importamos a aplicação Express e os carregadores (Loaders) necessários para iniciar a aplicação.
+    // O método Loaders.start() é chamado para iniciar os carregadores, e em seguida, o servidor é iniciado na porta 3000.  
+
+    SRC / index.js
+SRC / app.js
+SRC / routes.js.
+    SRC / Models / User_Model.js
+SRC / Controllers / User_Controllers.js
+SRC / Loaders / Index.js
+SRC / Loaders / mongodb.js
+
+// No arquivo app.js, criamos a aplicação Express e importamos as rotas definidas no arquivo routes.js.
+// Em seguida, exportamos a aplicação para ser usada no arquivo index.js.
+
+// No arquivo routes.js, definimos as rotas para as operações CRUD (Create, Read, Update, Delete) para os usuários.
+// Cada rota chama um método específico do controlador User_Controller.js, onde implementamos a lógica para cada operação.
+// O método store é responsável por criar um novo usuário, index lista todos os usuários, show exibe um usuário específico,
+// update atualiza um usuário e destroy deleta um usuário.
+
+// No arquivo index.js, importamos a aplicação Express e os carregadores (Loaders) necessários para iniciar a aplicação.
+// O método Loaders.start() é chamado para iniciar os carregadores, e em seguida, o servidor é iniciado na porta 3000.
